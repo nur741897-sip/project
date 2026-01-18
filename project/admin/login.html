@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin - Martel Otong</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            background-color: #d3d3d3; /* Abu-abu sesuai tema Abang */
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: sans-serif;
+        }
+
+        .login-card {
+            background-color: white;
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .login-card h2 {
+            font-weight: bold;
+            color: #00c4cc; /* Warna Cyan Martel Otong */
+            margin-bottom: 30px;
+        }
+
+        .form-control {
+            border-radius: 15px;
+            padding: 12px 20px;
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+
+        .btn-login-admin {
+            background-color: #00c4cc;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            width: 100%;
+            padding: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-login-admin:hover {
+            background-color: #00a8af;
+        }
+
+        .back-link {
+            display: block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <i class="fas fa-user-shield fa-3x mb-3" style="color: #00c4cc;"></i>
+        <h2>Login Admin</h2>
+        
+        <form id="loginForm">
+            <div class="text-start mb-1 ms-2"><small class="fw-bold">Username Admin</small></div>
+            <input type="text" id="username" class="form-control" placeholder="Masukkan username..." required>
+            
+            <div class="text-start mb-1 ms-2"><small class="fw-bold">Password</small></div>
+            <input type="password" id="password" class="form-control" placeholder="Masukkan password..." required>
+            
+            <button type="submit" class="btn-login-admin">Masuk ke Dashboard</button>
+        </form>
+
+        <a href="home.html" class="back-link"><i class="fas fa-arrow-left"></i> Kembali ke Beranda</a>
+    </div>
+
+    <script>
+        // SCRIPT LOGIN SEDERHANA
+        document.getElementById('loginForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Mencegah refresh halaman
+            
+            const user = document.getElementById('username').value;
+            const pass = document.getElementById('password').value;
+
+            // Kita set passwordnya: admin123
+            if (user === "admin" && pass === "admin123") {
+                alert("Login Berhasil! Selamat datang Chef Otong.");
+                window.location.href = "admin.html"; // Pindah ke halaman admin
+            } else {
+                alert("Username atau Password salah! Khusus Admin ya.");
+            }
+        });
+    </script>
+
+</body>
+</html>

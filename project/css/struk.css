@@ -1,0 +1,77 @@
+        body, html {
+            height: 100%;
+            margin: 0;
+            background-color: white; 
+            font-family: Arial, sans-serif;
+        }
+
+        .main-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .struk-card {
+            background-color: #d3d3d3; 
+            width: 100%;
+            max-width: 500px; 
+            padding: 60px 40px;
+            border-radius: 80px; 
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .struk-card h1 {
+            font-weight: bold;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: black;
+        }
+
+        .struk-detail {
+            background-color: white;
+            border-radius: 25px;
+            padding: 30px;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .struk-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .total-bayar {
+            border-top: 2px dashed #d3d3d3;
+            margin-top: 15px;
+            padding-top: 15px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.4rem;
+            color: #00c4cc;
+            font-weight: 900;
+        }
+
+        .btn-kembali {
+            background-color: #00c4cc;
+            color: white;
+            border: none;
+            border-radius: 15px;
+            width: 80%;
+            padding: 12px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn-kembali:hover {
+            background-color: #00a8af;
+            color: white;
+        }

@@ -1,0 +1,90 @@
+        body, html {
+            height: 100%;
+            margin: 0;
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .main-wrapper {
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            height: 100vh;
+            padding: 20px;
+        }
+
+        .login-card {
+            background-color: #d3d3d3; /* */
+            width: 100%;
+            max-width: 550px; 
+            padding: 60px 50px;
+            border-radius: 80px; /* */
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .login-card h1 {
+            font-weight: bold;
+            font-size: 3rem;
+            margin-bottom: 5px;
+            color: black;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 500;
+            margin-bottom: 40px;
+        }
+
+        .form-group-custom {
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .label-custom {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+
+        .input-custom {
+            width: 100%;
+            border: none;
+            border-radius: 12px;
+            padding: 15px;
+            background-color: white; /* */
+            outline: none;
+        }
+
+        /* Tombol Masuk */
+        .btn-masuk {
+            background-color: #00c4cc; /* */
+            color: white;
+            border: none;
+            border-radius: 15px;
+            width: 70%; 
+            padding: 12px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            display: inline-block;
+            text-decoration: none; /* Agar tidak ada garis bawah link */
+            transition: 0.3s;
+        }
+
+        .btn-masuk:hover {
+            background-color: #00a8af;
+            color: white;
+        }
+
+        .footer-text {
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+        .signup-link {
+            color: #00c4cc; /* */
+            text-decoration: none;
+        }
